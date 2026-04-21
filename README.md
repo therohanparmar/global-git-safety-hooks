@@ -21,7 +21,7 @@ These hooks help prevent accidental commits and pushes while improving visibilit
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/<your-username>/global-git-safety-hooks.git
+git clone https://github.com/therohanparmar/global-git-safety-hooks.git
 cd global-git-safety-hooks
 bash install.sh
 ```
